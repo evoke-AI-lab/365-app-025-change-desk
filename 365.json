@@ -29,5 +29,41 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-025-change-desk/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-025-change-desk/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-025-change-desk/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "英語聆聽",
+        "綜合技能",
+        "英文通告",
+        "口訊",
+        "摘錄證據",
+        "英文寫作"
+      ],
+      "en": [
+        "English listening",
+        "integrated skills",
+        "announcements",
+        "voice messages",
+        "evidence",
+        "writing a reply"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "先從英文單張抄下時間、地點和所需物品。依次聆聽兩段口訊，每次只改動有證據支持的欄目，旁邊記下口訊編號或關鍵詞。\n\n兩人交換紀錄，重播有分歧的一句。各自寫三句英文通知同學，再請對方根據回覆重述最新安排，看看是否仍有歧義。",
+      "en": "Record the time, place and items to bring from the flyer. Listen to both messages in order. Update only the fields supported by a message and note a cue or message number beside each change.\n\nSwap notes and replay one disputed sentence. Write a three-sentence update in English. Have a partner reconstruct the final plan from that reply alone."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "第二段留言沒有提到某項安排，應否刪除？",
+          "en": "Should we delete a detail if the second message leaves it out?"
+        },
+        "answer": {
+          "zh-HK": "找出最後一次明確提到該項安排的原句。若沒有取消或更改的證據，先保留該項，並標示任何仍須查問之處。",
+          "en": "Find the last sentence that explicitly addressed that detail. Keep it unless a message cancels or changes it, and flag anything still needing clarification."
+        }
+      }
+    ]
+  }
 }
